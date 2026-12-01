@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сердце Кати ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;overflow:hidden;
+ display:flex;align-items:center;justify-content:center;
+ flex-direction:column;
+ background:radial-gradient(circle,#4b102d,#160511 75%);
+ font-family:Arial,sans-serif;color:white;
+}
+.heart{
+ position:relative;width:170px;height:170px;
+ background:#ff176b;transform:rotate(-45deg);
+ box-shadow:0 0 35px #ff176b,0 0 90px #ff176b;
+ animation:beat 1.2s infinite;
+}
+.heart:before,.heart:after{
+ content:"";position:absolute;width:170px;height:170px;
+ background:#ff176b;border-radius:50%;
+}
+.heart:before{top:-85px;left:0}
+.heart:after{left:85px;top:0}
+@keyframes beat{
+ 0%,100%{transform:rotate(-45deg) scale(1)}
+ 50%{transform:rotate(-45deg) scale(1.13)}
+}
+.name{
+ margin-top:100px;font-size:48px;font-weight:bold;
+ color:white;text-shadow:0 0 12px #fff,0 0 30px #ff4d9b;
+ animation:glow 2s infinite alternate;
+}
+@keyframes glow{to{opacity:.55;text-shadow:0 0 25px #ff8ab8}}
+p{font-size:17px;color:#ffc4dc;margin-top:18px}
+</style>
+</head>
+<body>
+<div class="heart"></div>
+<div class="name">Катя</div>
+<p>Ты особенная ❤️</p>
+</body>
+</html>
